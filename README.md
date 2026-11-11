@@ -49,19 +49,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="left">
-  <a href="https://github.com/PSJ-creator">
-    <img src="https://github-readme-stats.vercel.app/api?username=PSJ-creator&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  </a>
-  <br>
-  <a href="https://github.com/PSJ-creator">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PSJ-creator&layout=compact&theme=radical&hide_border=true&v=1" alt="Top Langs" />
-  </a>
-</div>
-
----
 
 ### 🔗 Tech Blog
 <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/>
