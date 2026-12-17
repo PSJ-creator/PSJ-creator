@@ -45,7 +45,8 @@
 ### 🚀 Projects
 
 - **Game Hub** : Java Servlet/JDBC 기반 게임 커뮤니티 플랫폼 CRUD 구현
-- **제주 야호 (Jeju Yaho)** : React 기반 UI/UX 구현, 공공데이터(숙박업소) 호출, GitHub Actions CI/CD 구축
+- **제주 숙소 예약 플랫폼 (Jeju Yaho)** : React 기반 UI/UX 구현, 공공데이터(숙박업소) 호출, GitHub Actions CI/CD 구축
+- **AI 역량 진단 플랫폼 (pAIr)** : Spring Boot 기반 인증·결제·채점 큐 구현, AWS 블루그린 무중단 배포와 CI/CD 구축
 
 ---
 
