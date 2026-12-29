@@ -18,7 +18,7 @@
   - Database Architecture & Query Optimization
 
 - 🎓 **Education:**
-  - Spring AI 기반 멀티 에이전트 서비스 개발 과정
+  - Spring AI 기반 멀티 에이전트 서비스 개발 과정 - 26.07 ~ 26.12
 
 - 📜 **Certifications:**
   - 정보처리산업기사
